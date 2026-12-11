@@ -46,12 +46,15 @@ PAGES = [
     ("07-motion-broadcast", "07", "Motion & Broadcast", "Art Direction"),
     ("08-apparel-labeling", "08", "Apparel & Labeling", "Production"),
     ("09-digital-social", "09", "Digital, Social & Co-Branding", "Production"),
+    ("10-factory-sourcing", "10", "Module 2 · Factory Sourcing Matrix", "Venture Builder"),
+    ("11-launch-budget", "11", "Module 3 · Launch Budget & Projection", "Venture Builder"),
+    ("12-gtm-roadmap", "12", "Module 4 · Go-To-Market Roadmap", "Venture Builder"),
 ]
 
 CFG = {
     "title": "SØLVE® Brand Identity Guidelines",
     "mantra": "CIRCULAR.",
-    "version": "SYSTEM v1.0",
+    "version": "SYSTEM v2.0",
     "copyright": "2026 SØLVE®. All geometry reserved.",
     "editBase": "https://github.com/logansolamanhermes/solve/edit/main/content/",
     "feedback": "https://github.com/logansolamanhermes/solve/issues/new?labels=feedback",
@@ -291,13 +294,16 @@ def render_page(slug, num, title, group, cfg, search_json):
         p_at = article.find("<p>", h1_end)
         if p_at != -1:
             article = article[:p_at] + '<p class="lede">' + article[p_at + 3:]
-    h1_text = _strip_tags(re.search(r"<h1[^>]*>(.*?)</h1>", article, flags=re.S).group(1))
+    # NOTE (11 Dec 2026): H1/TOC text comes out of md_to_html already entity-escaped
+    # (e.g. "&" -> "&amp;"), so unescape BEFORE _html.escape re-escapes it downstream,
+    # otherwise titles/crumbs render as "&amp;amp;" (double-escape bug found live 11 Dec 2026).
+    h1_text = _html.unescape(_strip_tags(re.search(r"<h1[^>]*>(.*?)</h1>", article, flags=re.S).group(1)))
     page_title = h1_text or meta.get("title", title)
 
     # TOC from h2/h3.
     toc_items = []
     for hm in re.finditer(r'<h([23]) id="([^"]+)">(.*?)</h[23]>', article, flags=re.S):
-        lvl, hid, inner = hm.group(1), hm.group(2), _strip_tags(hm.group(3))
+        lvl, hid, inner = hm.group(1), hm.group(2), _html.unescape(_strip_tags(hm.group(3)))
         toc_items.append(
             f'<li class="lvl{lvl}"><a href="#{hid}">{_html.escape(inner)}</a></li>'
         )
@@ -389,6 +395,7 @@ def render_page(slug, num, title, group, cfg, search_json):
     <span>Search guidelines…</span><kbd>CTRL K</kbd>
   </button>
   <div id="socials" style="display:flex;gap:2px">{soc_html}</div>
+
 </header>
 
 <div class="shell">
@@ -407,6 +414,16 @@ def render_page(slug, num, title, group, cfg, search_json):
   </aside>
 
   <main class="main">
+      <nav class="toc" id="toc" aria-label="On this page">
+        <div class="toclabel">On this page</div>
+        <ol id="toclist">{toc_html}</ol>
+      <div class="tocfoot" id="tocfoot">
+        <a href="https://github.com/logansolamanhermes/solve/issues/new?labels=feedback" target="_blank" rel="noopener">Question? Give us feedback →</a>
+        <a href="https://github.com/logansolamanhermes/solve/blob/main/ASSETS.md" target="_blank" rel="noopener">Artwork register ↗</a>
+        <a href="https://github.com/logansolamanhermes/solve" target="_blank" rel="noopener">Repository ↗</a>
+      </div>
+    </nav>
+      </nav>
     <div class="col">
       <div class="crumbs" id="crumbs">{crumbs}</div>
       <article class="article" id="article">
@@ -415,16 +432,6 @@ def render_page(slug, num, title, group, cfg, search_json):
       <div class="pager" id="pager">{pager}</div>
       <div class="pagefoot" id="pagefoot">{foot}</div>
     </div>
-
-    <nav class="toc" id="toc" aria-label="On this page">
-      <div class="toclabel">On this page</div>
-      <ol id="toclist">{toc_html}</ol>
-      <div class="tocfoot" id="tocfoot">
-        <a href="https://github.com/logansolamanhermes/solve/issues/new?labels=feedback" target="_blank" rel="noopener">Question? Give us feedback →</a>
-        <a href="https://github.com/logansolamanhermes/solve/blob/main/ASSETS.md" target="_blank" rel="noopener">Artwork register ↗</a>
-        <a href="https://github.com/logansolamanhermes/solve" target="_blank" rel="noopener">Repository ↗</a>
-      </div>
-    </nav>
   </main>
 </div>
 

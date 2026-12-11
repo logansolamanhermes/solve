@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img">
 <rect width="1600" height="1100" fill="#F2EFE9"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#0047AB">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
+<text x="64" y="52" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" letter-spacing="3" fill="#0047AB" font-weight="300">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
 <path d="M650 120 L760 120 L800 90 L840 120 L950 120 L1040 190 L990 260 L950 240 L950 420 L650 420 L650 240 L610 260 L560 190 Z" fill="none" stroke="#1E352F" stroke-width="2"/>
 <text x="800" y="470" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="middle" font-weight="400">GARMENT — SØLVE SHELL</text>
 <line x1="700" y1="180" x2="420" y2="540" stroke="#1E352F" stroke-width="1" stroke-dasharray="4 4"/>
@@ -27,4 +27,5 @@
 <text x="64" y="940" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">STITCH: 12 PER INCH · FLATLOCK AT SEAMS · BARTACK INDICATED BY HAIRLINES</text>
 <text x="64" y="970" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">QUALITY GATE: LABEL CENTRED ±1 MM · HEM PORTAL STRAIGHT, NOT SKEWED · NO THREAD TAIL</text>
 <text x="64" y="1040" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">CARE: WASH COLD · LINE DRY · NO SOFTENER</text>
+<rect x="28" y="28" width="1544" height="1044" fill="none" stroke="#B3AC97" stroke-width="1"/><circle cx="28" cy="28" r="4" fill="#0047AB"/><circle cx="1572" cy="28" r="4" fill="#1E352F"/><circle cx="28" cy="1072" r="4" fill="#1E352F"/><circle cx="1572" cy="1072" r="4" fill="#0047AB"/>
 </svg>

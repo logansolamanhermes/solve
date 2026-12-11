@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
 <rect width="1600" height="700" fill="#F2EFE9"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#0047AB">FIG 07.1 — INDEX GLIDE · STORYBOARD</text>
+<text x="64" y="52" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" letter-spacing="3" fill="#0047AB" font-weight="300">FIG 07.1 — INDEX GLIDE · STORYBOARD</text>
 <path d="M120 120 C 400 120, 520 180, 1480 180" fill="none" stroke="#0047AB" stroke-width="2"/>
 <text x="120" y="100" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#0047AB" text-anchor="start" font-weight="400">CUBIC-BEZIER(.22, .61, .36, 1) — FRICTION, NOT SPRING</text>
 <text x="1536" y="100" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#1E352F" text-anchor="end" font-weight="400">MIN VELOCITY 4% · NEVER 0</text>
@@ -38,4 +38,5 @@
 <text x="1528" y="200" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#0047AB" text-anchor="middle" font-weight="400">LOOP SEAM</text>
 <text x="64" y="640" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">X-AXIS ONLY · 2.4 S PER SCREEN WIDTH · SEAMLESS LOOP, NO VISIBLE RESET</text>
 <text x="64" y="670" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">TICK WEIGHT 2 PT, ACCENT, NO GLOW</text>
+<rect x="28" y="28" width="1544" height="644" fill="none" stroke="#B3AC97" stroke-width="1"/><circle cx="28" cy="28" r="4" fill="#0047AB"/><circle cx="1572" cy="28" r="4" fill="#1E352F"/><circle cx="28" cy="672" r="4" fill="#1E352F"/><circle cx="1572" cy="672" r="4" fill="#0047AB"/>
 </svg>

@@ -1,6 +1,6 @@
 ---
 title: Overview & Contents
-updated: Source of record · v1.0
+updated: Source of record · v2.0
 file: index.md
 ---
 # OVERVIEW & CONTENTS
@@ -77,6 +77,7 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 | Fig 09.1 | Digital & Co-Branding | `cobrand-lockup.svg` | done |
 
 ## CHANGE LOG
+- **v2.0** — Deep-skin retrofit (Scandinavian editorial): navigation re-sited as a centred horizontal index, article in a narrow 36rem measure with the TOC as a left-hand margin-note rail, sentence-case light display type with a drop-cap lede, unframed figures with hairline captions, all 11 SVG diagrams re-drawn in an editorial style. Content and Module 3 figures unchanged. Studio-reject photograph re-made so the subject matches the field shot.
 
 - **v1.4** — Venture Builder launch package (Modules 2–4) added after §09: Module 2 Factory Sourcing Matrix (6 verified China & Vietnam manufacturers), Module 3 Launch Budget & Q1–Q4 Financial Projection on $150,000 seed capital, Module 4 Go-To-Market 90-day Roadmap. Brand Identity & Verbal Architecture (§01–§09) unchanged.
 - **v1.0** — System published. Ten sections, fourteen reserved artworks, zero vector files received.

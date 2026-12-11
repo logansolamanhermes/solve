@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
 <rect width="1600" height="900" fill="#F2EFE9"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#0047AB">FIG 06.2 — Z-DEPTH FRAMING · THREE PLANES</text>
+<text x="64" y="52" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" letter-spacing="3" fill="#0047AB" font-weight="300">FIG 06.2 — Z-DEPTH FRAMING · THREE PLANES</text>
 <path d="M64 300 L400 240 L700 290 L1000 230 L1300 285 L1536 250 L1536 900 L64 900 Z" fill="#E9E6DC"/>
 <path d="M64 300 L400 240 L700 290 L1000 230 L1300 285 L1536 250" fill="none" stroke="#1E352F" stroke-width="2"/>
 <text x="1536" y="280" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="end" font-weight="400">BACKGROUND: RIDGE + GROUND SKY</text>
@@ -16,4 +16,5 @@
 <text x="64" y="760" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#F2EFE9" text-anchor="start" font-weight="400">FOREGROUND — RIDGE, OUT OF FOCUS</text>
 <text x="64" y="790" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#F2EFE9" text-anchor="start" font-weight="400">FOREGROUND ≥ 18% OF FRAME</text>
 <text x="64" y="880" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">PORTAL APPLIED IN-CAMERA AS FRAMING REFERENCE, REPLACED IN POST AT 0.5X OFFSET</text>
+<rect x="28" y="28" width="1544" height="844" fill="none" stroke="#B3AC97" stroke-width="1"/><circle cx="28" cy="28" r="4" fill="#0047AB"/><circle cx="1572" cy="28" r="4" fill="#1E352F"/><circle cx="28" cy="872" r="4" fill="#1E352F"/><circle cx="1572" cy="872" r="4" fill="#0047AB"/>
 </svg>

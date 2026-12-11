@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img">
 <rect width="1600" height="900" fill="#F2EFE9"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#0047AB">FIG 04.1 — TYPE SPECIMEN · DISPLAY LADDER</text>
+<text x="64" y="52" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14" letter-spacing="3" fill="#0047AB" font-weight="300">FIG 04.1 — TYPE SPECIMEN · DISPLAY LADDER</text>
 <text x="64" y="130" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#1E352F" text-anchor="start" font-weight="700">CIRCULAR BY DESIGN</text>
 <text x="1536" y="130" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="end" font-weight="400">H1 — 48 PT · −3% · ALL-CAPS</text>
 <text x="64" y="225" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="40" letter-spacing="-3" fill="#1E352F" text-anchor="start" font-weight="700">MEASURED TO THE GRAM</text>
@@ -25,4 +25,5 @@
 <line x1="64" y1="844" x2="980" y2="844" stroke="#0047AB" stroke-width="3"/>
 <text x="1020" y="854" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#0047AB" text-anchor="start" font-weight="400">WRONG TRADEMARK</text>
 <text x="64" y="880" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">DISPLAY: Inter · TECHNICAL: IBM PLEX MONO · NUMBERS IN MONO</text>
+<rect x="28" y="28" width="1544" height="844" fill="none" stroke="#B3AC97" stroke-width="1"/><circle cx="28" cy="28" r="4" fill="#0047AB"/><circle cx="1572" cy="28" r="4" fill="#1E352F"/><circle cx="28" cy="872" r="4" fill="#1E352F"/><circle cx="1572" cy="872" r="4" fill="#0047AB"/>
 </svg>
